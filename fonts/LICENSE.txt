@@ -1,0 +1,3 @@
+Latin Modern (GUST e-foundry), distributed under the GUST Font License.
+https://www.gust.org.pl/projects/e-foundry/latin-modern
+WOFF2 files from the latex.css project: https://github.com/vincentdoerig/latex-css
