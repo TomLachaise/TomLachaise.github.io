@@ -155,7 +155,7 @@ img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
 .schema .red { fill: var(--red); }
 
 /* radar du Research statement : gris pour la toile, noir pour l'expérience, rouge pour l'intérêt */
-.radar { display: block; width: 100%; max-width: 24em; margin: 0 auto; }
+.radar { display: block; overflow: visible; width: 100%; max-width: 24em; margin: 0 auto; }
 .radar .ring, .radar .axis { fill: none; stroke: #808080; stroke-width: 0.7; }
 .radar .exp { fill: #000; fill-opacity: 0.1; stroke: #000; stroke-width: 5; stroke-linejoin: round; }
 .radar .int { fill: none; stroke: var(--red); stroke-width: 2; }
@@ -236,7 +236,6 @@ footer p { padding: 0 1.25em 2em; text-align: center; text-indent: 0; }
   .links a { margin: 0 0.5em; }
   #contact .links a { margin: 0 1em 0 0; }
   .sep { display: none; }
-  .radar { overflow: visible; }
   .radar text { font-size: 16.5px; }
 
   /* colonne trop étroite pour justifier sans trous entre les mots */
