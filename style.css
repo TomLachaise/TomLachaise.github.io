@@ -116,6 +116,7 @@ h1 {
 
 .author, .date { margin: 0 0 0.5em; font-size: 1.2em; }
 header .links, #contact .links { margin-top: 1em; }
+header .links a { white-space: nowrap; }
 
 .abstract { margin: 0 2.5em 2em; font-size: 0.9em; }
 .abstract h2 { margin: 0 0 0.4em; font-size: 1em; text-align: center; }
@@ -152,6 +153,42 @@ img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
 .schema text { font-family: var(--serif); font-size: 14px; text-anchor: middle; }
 .schema .b { font-size: 15px; font-weight: 700; }
 .schema .red { fill: var(--red); }
+
+/* radar du Research statement : gris pour la toile, noir pour l'expérience, rouge pour l'intérêt */
+.radar { display: block; width: 100%; max-width: 24em; margin: 0 auto; }
+.radar .ring, .radar .axis { fill: none; stroke: #808080; stroke-width: 0.7; }
+.radar .exp { fill: #000; fill-opacity: 0.1; stroke: #000; stroke-width: 5; stroke-linejoin: round; }
+.radar .int { fill: none; stroke: var(--red); stroke-width: 2; }
+.radar .pe { fill: #000; }
+.radar .pi { fill: var(--red); stroke: #fff; stroke-width: 1; }
+.radar .hit { fill: transparent; }
+.radar .spoke { stroke: none; }
+.radar text { font-family: var(--serif); font-size: 15px; fill: #000; text-decoration: underline dotted; }
+.radar a { cursor: pointer; text-decoration: none; }
+.radar a:hover { background: none; }
+.radar a:hover text, .radar a[aria-pressed="true"] text { fill: var(--red); }
+.radar a[aria-pressed="true"] text { font-weight: 700; text-decoration: none; }
+.radar a[aria-pressed="true"] .spoke { stroke: var(--red); stroke-width: 1.2; }
+.radar a:focus { outline: none; }
+.radar a:focus-visible .hit { stroke: #000; stroke-dasharray: 2 2; }
+
+.key { margin-top: 0.4em; text-align: center; text-indent: 0; }
+.k { margin: 0 0.7em; white-space: nowrap; }
+.k::before { content: ""; display: inline-block; width: 1.8em; margin-right: 0.45em; border-top: 2px solid var(--red); vertical-align: 0.28em; }
+.k.exp::before { border-top: 5px solid #000; vertical-align: 0.2em; }
+
+.js-only { display: none; }
+.js .js-only { display: inline; }
+.panels { max-width: 31em; margin: 0.9em auto 0; }
+.panel { margin-bottom: 0.7em; }
+.panel p { text-align: left; text-indent: 0; hyphens: manual; }
+
+/* les quatre résumés occupent la même case : la page ne bouge pas quand on change */
+@media screen {
+  .js .panels { display: grid; padding: 0.6em 0; border-top: 1px solid #000; border-bottom: 1px solid #000; }
+  .js .panel { grid-area: 1 / 1; margin: 0; }
+  .js .panel.off { visibility: hidden; }
+}
 
 table { margin: 0 auto; border-collapse: collapse; }
 th, td { padding: 0.2em 0.55em; border: 1px solid #000; font-weight: 400; text-align: left; vertical-align: top; }
@@ -199,6 +236,8 @@ footer p { padding: 0 1.25em 2em; text-align: center; text-indent: 0; }
   .links a { margin: 0 0.5em; }
   #contact .links a { margin: 0 1em 0 0; }
   .sep { display: none; }
+  .radar { overflow: visible; }
+  .radar text { font-size: 16.5px; }
 
   /* colonne trop étroite pour justifier sans trous entre les mots */
   p { text-align: left; }

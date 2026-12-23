@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research statement – Tom Lachaise</title>
+  <meta name="description" content="Four frontiers of clinical research: trials inside routine care and registries, AI for clinical operations, patient co-design and Long COVID.">
+  <link rel="canonical" href="https://tomlachaise.com/research/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research statement – Tom Lachaise">
+  <meta property="og:description" content="Four frontiers of clinical research: trials inside routine care and registries, AI for clinical operations, patient co-design and Long COVID.">
+  <meta property="og:url" content="https://tomlachaise.com/research/">
+  <meta property="og:image" content="https://tomlachaise.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/images/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/LM-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<nav class="top">
+  <p><a href="/">Tom Lachaise</a></p>
+</nav>
+
+<main>
+
+  <header>
+    <h1>Research statement</h1>
+    <p class="author">At the frontiers of clinical research</p>
+    <p class="date">Tom Lachaise, December 2026</p>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>Between a good medical question and a reliable answer lies a long chain of protocols, sites, data and people. That chain is my subject. This statement describes four frontiers where I think clinical research can improve now (Figure&nbsp;<a class="ref" href="#f1">1</a>), what I bring to each, and the questions I would like to work on.</p>
+  </section>
+
+  <figure id="f1">
+    <svg class="radar" viewBox="-182 -140 364 280" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Radar chart of the four frontiers">
+      <polygon class="ring" points="0,-21 21,0 0,21 -21,0"/>
+      <polygon class="ring" points="0,-42 42,0 0,42 -42,0"/>
+      <polygon class="ring" points="0,-63 63,0 0,63 -63,0"/>
+      <polygon class="ring" points="0,-84 84,0 0,84 -84,0"/>
+      <polygon class="ring" points="0,-105 105,0 0,105 -105,0"/>
+      <line class="axis" x1="0" y1="0" x2="0" y2="-105"/>
+      <line class="axis" x1="0" y1="0" x2="105" y2="0"/>
+      <line class="axis" x1="0" y1="0" x2="0" y2="105"/>
+      <line class="axis" x1="0" y1="0" x2="-105" y2="0"/>
+      <polygon class="exp" points="0,-42 84,0 0,84 -84,0"/>
+      <polygon class="int" points="0,-105 84,0 0,84 -84,0"/>
+      <a href="#s2" data-panel="p2" aria-label="AI for clinical operations: interest 5 of 5, experience 2 of 5"><polygon class="hit" points="-105,-140 105,-140 105,-105 0,0 -105,-105"/><line class="spoke" x1="0" y1="0" x2="0" y2="-105"/><circle class="pe" cx="0" cy="-42" r="5"/><circle class="pi" cx="0" cy="-105" r="3.2"/><text x="0" y="-119" text-anchor="middle"><tspan x="0" dy="0">AI for clinical operations</tspan></text></a>
+      <a href="#s1" data-panel="p1" aria-label="Trials inside routine care and registries: interest 4 of 5, experience 4 of 5"><polygon class="hit" points="105,-105 182,-105 182,105 105,105 0,0"/><line class="spoke" x1="0" y1="0" x2="105" y2="0"/><circle class="pe" cx="84" cy="0" r="5"/><circle class="pi" cx="84" cy="0" r="3.2"/><text x="113" y="-3" text-anchor="start"><tspan x="113" dy="0">Trials and</tspan><tspan x="113" dy="17">registries</tspan></text></a>
+      <a href="#s3" data-panel="p3" aria-label="Patients as co-designers: interest 4 of 5, experience 4 of 5"><polygon class="hit" points="105,105 105,140 -105,140 -105,105 0,0"/><line class="spoke" x1="0" y1="0" x2="0" y2="105"/><circle class="pe" cx="0" cy="84" r="5"/><circle class="pi" cx="0" cy="84" r="3.2"/><text x="0" y="130" text-anchor="middle"><tspan x="0" dy="0">Patients as co-designers</tspan></text></a>
+      <a href="#s4" data-panel="p4" aria-label="Long COVID as a test case: interest 4 of 5, experience 4 of 5"><polygon class="hit" points="-105,105 -182,105 -182,-105 -105,-105 0,0"/><line class="spoke" x1="0" y1="0" x2="-105" y2="0"/><circle class="pe" cx="-84" cy="0" r="5"/><circle class="pi" cx="-84" cy="0" r="3.2"/><text x="-113" y="-3" text-anchor="end"><tspan x="-113" dy="0">Long</tspan><tspan x="-113" dy="17">COVID</tspan></text></a>
+    </svg>
+    <p class="key"><span class="k int">Interest</span> <span class="k exp">Experience</span></p>
+    <figcaption>Figure 1 – My four frontiers, self-rated from 0 (centre) to 5 (outer line).<span class="js-only"> Select a frontier to see my question.</span></figcaption>
+    <div class="panels" aria-live="polite">
+      <div class="panel" id="p2"><p><b>AI for clinical operations.</b> Interest 5/5, experience 2/5: quality checks and text classification at a university hospital, AI-assisted programming.</p>
+        <p><i>Which tasks in a trial can AI take over safely, and how much time, money and error does it save once human review is counted?</i> Section&nbsp;<a class="ref" href="#s2">2</a></p></div>
+      <div class="panel" id="p1"><p><b>Trials inside routine care and registries.</b> Interest 4/5, experience 4/5: 32 sites monitored in seven countries, about 20 registry centres coordinated.</p>
+        <p><i>What do a registry and its centres need before they can host a randomised trial, and how can they tell that they are ready?</i> Section&nbsp;<a class="ref" href="#s1">1</a></p></div>
+      <div class="panel" id="p3"><p><b>Patients as co-designers.</b> Interest 4/5, experience 4/5: 11 projects as a research partner.</p>
+        <p><i>When patients help to design a study, what changes in its outcomes, its recruitment and its retention?</i> Section&nbsp;<a class="ref" href="#s3">3</a></p></div>
+      <div class="panel" id="p4"><p><b>Long COVID as a test case.</b> Interest 4/5, experience 4/5: the LC Trials Atlas, with 1,376 studies mapped.</p>
+        <p><i>How many of these studies are large enough, comparable enough and reported, and where would one shared protocol do more than ten separate ones?</i> Section&nbsp;<a class="ref" href="#s4">4</a></p></div>
+    </div>
+  </figure>
+
+  <section id="s1">
+    <h2><span class="n">1</span>Trials inside routine care and registries</h2>
+    <p>Randomisation remains the most reliable way to know whether a treatment works, and large observational datasets do not replace it [<a class="ref" href="#r1">1</a>]. But trials have become so costly and complex that promising treatments are dropped for financial reasons, and existing ones may never be tested reliably [<a class="ref" href="#r2">2</a>]. One way out is to build trials into the care and the registries that already exist.</p>
+    <p>RECOVERY did it with ordinary hospital care. A simple protocol compared dexamethasone with usual care in 6,425 patients with Covid-19: 22.9% against 25.7% had died at 28 days, with the benefit limited to patients on oxygen or ventilation [<a class="ref" href="#r3">3</a>]. TASTE did it with a registry: 7,244 patients with a heart attack were enrolled through the Swedish coronary angiography registry and followed through national registries, and none was lost to follow-up [<a class="ref" href="#r4">4</a>]. The revised good clinical practice guideline, which asks for quality by design and proportionate oversight, leaves room for such designs [<a class="ref" href="#r5">5</a>].</p>
+    <p>A registry can host a trial only if its data are clean at entry, its centres trained and its definitions shared. I worked on these conditions for the French national observatory of chronic myeloid leukaemia, with about 20 centres.</p>
+    <p><b>My question:</b> what do a registry and its centres need before they can host a randomised trial, and how can they tell that they are ready?</p>
+  </section>
+
+  <section id="s2">
+    <h2><span class="n">2</span>AI for faster, better and cheaper clinical operations</h2>
+    <p>Running a trial still means a great deal of manual, repetitive work: screening records, checking data, chasing queries, preparing visits. Some of it adds little. Checking every data point against its source is expensive, and a literature review found little objective evidence that it protects data integrity better than lighter methods [<a class="ref" href="#r6">6</a>].</p>
+    <p>My main interest is in using AI to automate and optimise this work, so that trials start sooner, recruit faster, produce cleaner data and cost less. The first solid results are encouraging. In a randomised comparison of 4,476 patients, with equal staff time in both groups, screening assisted by a language model found 20.4% of patients eligible, against 12.7% with manual screening, and reached the answer faster [<a class="ref" href="#r7">7</a>]. For data cleaning, an experiment with ten reviewers reports six times the throughput with fewer errors, but it is a preprint from the developers of the tool [<a class="ref" href="#r8">8</a>]. Such claims need independent tests.</p>
+    <p>I would work in this order: remove the procedures that add nothing, automate what is repetitive, and keep a person accountable for every decision that affects a patient or a result. European and US regulators also expect validation and oversight in proportion to the risk [<a class="ref" href="#r9">9</a>]. I know where the time goes: I monitored 32 sites in seven countries, then built automated checks and a remote-monitoring module for a national registry. At the university hospital, I also used language models to categorise adverse events written in free text and to design quality checks, with no patient data involved. Today I develop the LC Trials Atlas with AI-assisted programming [<a class="ref" href="#r10">10</a>].</p>
+    <p><b>My question:</b> which tasks in a trial can AI take over safely, and how much time, money and error does it save once human review is counted? I would test each tool against current practice, on the same data.</p>
+  </section>
+
+  <section id="s3">
+    <h2><span class="n">3</span>Patients as co-designers</h2>
+    <p>For the Long COVID Companion app, three patients and two health professionals worked as co-researchers. They reviewed the protocol, the interview guide, the survey and the consent forms, partly to keep the burden on participants low [<a class="ref" href="#r11">11</a>]. As a research partner with the patient association #ApresJ20, I have contributed to 11 projects on Long COVID, and our review describes how patients moved from lived experience to co-designing research and care [<a class="ref" href="#r12">12</a>].</p>
+    <p>Co-design is a method, and I would like to see it evaluated like one. The same holds for digital measures: vocal biomarkers, for example, still need clinical validation before they are used in daily practice [<a class="ref" href="#r11">11</a>].</p>
+    <p><b>My question:</b> when patients help to design a study, what changes in its outcomes, its recruitment and its retention?</p>
+  </section>
+
+  <section id="s4">
+    <h2><span class="n">4</span>Long COVID as a test case</h2>
+    <p>Long COVID brings these problems together: varied symptoms, several candidate mechanisms and no agreed biomarker. The LC Trials Atlas, which I started in 2023 as a spreadsheet of 423 trials, now maps 1,376 registered therapeutic and diagnostic studies [<a class="ref" href="#r10">10</a>]. A long list of studies is not yet an answer. If they are small, measure different things or are never reported, they will not add up.</p>
+    <p><b>My question:</b> how many of these studies are large enough, comparable enough and reported, and where would one shared protocol do more than ten separate ones? What we learn should also serve other post-infectious diseases, and the next pandemic.</p>
+  </section>
+
+  <section id="s5">
+    <h2><span class="n">5</span>How I work</h2>
+    <p>I trained in ecology, where I ran multi-site field experiments under conditions nobody controls. It taught me to put design before analysis and to expect variation between sites. I then learned clinical research from the inside, in a contract research organisation, a university hospital and a patient association.</p>
+    <p>None of these questions belongs to one profession. They need clinicians, statisticians, patients and sites in the same conversation, and my place is in the connections between them. I would like to pursue them with a team working on pragmatic trials, AI in clinical operations, patient partnership or post-infectious diseases.</p>
+  </section>
+
+  <section id="references">
+    <h2>References</h2>
+    <ol class="biblio">
+      <li id="r1"><span class="num">[1]</span> Collins R, Bowman L, Landray M, Peto R. The magic of randomization versus the myth of real-world evidence. <i>New England Journal of Medicine</i> 2020;382:674–8. <a href="https://doi.org/10.1056/NEJMsb1901642">doi:10.1056/NEJMsb1901642</a></li>
+      <li id="r2"><span class="num">[2]</span> Bowman L, Weidinger F, Albert MA, et al. Randomized trials fit for the 21st century. <i>European Heart Journal</i> 2023;44:931–4. <a href="https://doi.org/10.1093/eurheartj/ehac633">doi:10.1093/eurheartj/ehac633</a></li>
+      <li id="r3"><span class="num">[3]</span> RECOVERY Collaborative Group. Dexamethasone in hospitalized patients with Covid-19. <i>New England Journal of Medicine</i> 2021;384:693–704. <a href="https://doi.org/10.1056/NEJMoa2021436">doi:10.1056/NEJMoa2021436</a></li>
+      <li id="r4"><span class="num">[4]</span> Fröbert O, Lagerqvist B, Olivecrona GK, et al. Thrombus aspiration during ST-segment elevation myocardial infarction. <i>New England Journal of Medicine</i> 2013;369:1587–97. <a href="https://doi.org/10.1056/NEJMoa1308789">doi:10.1056/NEJMoa1308789</a></li>
+      <li id="r5"><span class="num">[5]</span> International Council for Harmonisation. Guideline for good clinical practice E6(R3). Final version, 6 January 2025. <a href="https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf">ICH (PDF)</a></li>
+      <li id="r6"><span class="num">[6]</span> Olsen R, Bihlet AR, Kalakou F, Andersen JR. The impact of clinical trial monitoring approaches on data integrity and cost: a review of current literature. <i>European Journal of Clinical Pharmacology</i> 2016;72:399–412. <a href="https://doi.org/10.1007/s00228-015-2004-y">doi:10.1007/s00228-015-2004-y</a></li>
+      <li id="r7"><span class="num">[7]</span> Unlu O, Varugheese M, Shin J, et al. Manual vs AI-assisted prescreening for trial eligibility using large language models: a randomized clinical trial. <i>JAMA</i> 2025;333:1084–7. <a href="https://doi.org/10.1001/jama.2024.28047">doi:10.1001/jama.2024.28047</a></li>
+      <li id="r8"><span class="num">[8]</span> Purri M, Patel A, Deurrell E. Leveraging AI to accelerate medical data cleaning: a comparative study of AI-assisted vs. traditional methods. Preprint, <i>arXiv</i> 2025. <a href="https://doi.org/10.48550/arXiv.2508.05519">doi:10.48550/arXiv.2508.05519</a></li>
+      <li id="r9"><span class="num">[9]</span> European Medicines Agency, US Food and Drug Administration. Guiding principles of good AI practice in drug development. January 2026. <a href="https://www.ema.europa.eu/en/documents/other/guiding-principles-good-ai-practice-drug-development_en.pdf">EMA (PDF)</a></li>
+      <li id="r10"><span class="num">[10]</span> Lachaise T. LC Trials Atlas, based on WHO ICTRP data (export of 3 November 2026). <a href="https://longcovid-trials.lc-trials.workers.dev/">LC Trials Atlas</a></li>
+      <li id="r11"><span class="num">[11]</span> Fischer A, Aguayo G, Pinker I, Oustric P, <b>Lachaise T</b>, et al. Co-design of a voice-based app to monitor long COVID symptoms with its end-users: a mixed-method study. <i>Digital Health</i> 2024;10. <a href="https://doi.org/10.1177/20552076241272671">doi:10.1177/20552076241272671</a></li>
+      <li id="r12"><span class="num">[12]</span> Oustric P, Leibl I, Damamme MR, et al., <b>Lachaise T</b>, et al. Mobilisation des patients atteints de Covid long : de l’expérience vécue à la coconstruction de la recherche et des parcours de soins. <i>médecine/sciences</i> 2026;42:719–28. <a href="https://doi.org/10.1051/medsci/2026125">doi:10.1051/medsci/2026125</a></li>
+    </ol>
+  </section>
+
+</main>
+
+<footer><p>© 2026 Tom Lachaise</p></footer>
+
+<script src="/research/radar.js"></script>
+</body>
+</html>
