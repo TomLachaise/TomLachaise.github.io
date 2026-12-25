@@ -41,9 +41,9 @@ body {
   font-kerning: normal;
 }
 
-/* 49,5 em de texte + marges : plus large que l'article LaTeX (34,5 em), au choix de Tom */
+/* 780 px de texte (43,3 em) + marges : plus large que l'article LaTeX (34,5 em), au choix de Tom */
 main {
-  max-width: 52em;
+  max-width: 45.83em;
   margin: 0 auto;
   padding: 1.6em 1.25em 2em;
 }
@@ -95,10 +95,13 @@ a.ref:hover, a.ref:visited:hover { background: var(--red); color: #fff; }
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0 2em;
-  max-width: 52em;
+  max-width: 45.83em;
   margin: 0 auto;
   padding: 0.8em 1.25em 0;
 }
+
+/* menu allemand plus long : il lui faut 863 px pour tenir sur une ligne */
+:lang(de) > body .top { max-width: 52em; }
 
 .top p, #contact .links {
   text-align: left;
@@ -144,7 +147,7 @@ h3:has(.n) { padding-left: 2.1em; }
 
 /* 7. Figures et tableaux ---------------------------------- */
 figure { margin: 1.3em 0; text-align: center; }
-figcaption { margin-top: 0.6em; }
+figcaption { margin-top: 0.6em; text-wrap: balance; }
 figcaption:first-child { margin: 0 0 0.6em; }
 
 img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
