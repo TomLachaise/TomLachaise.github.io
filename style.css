@@ -41,11 +41,11 @@ body {
   font-kerning: normal;
 }
 
-/* 34,5 em de texte (\textwidth = 345 pt pour un corps de 10 pt) + marges */
+/* 49,5 em de texte + marges : plus large que l'article LaTeX (34,5 em), au choix de Tom */
 main {
-  max-width: 37em;
+  max-width: 52em;
   margin: 0 auto;
-  padding: 2.5em 1.25em 3em;
+  padding: 1.6em 1.25em 2em;
 }
 
 /* \parindent 15 pt, \parskip 0 */
@@ -57,6 +57,10 @@ p {
 }
 
 h2 + p, h3 + p, header + p, figure + p { text-indent: 0; }
+
+/* Research statement : une ligne vide entre les paragraphes, sans alinéa */
+.spaced section > p { text-indent: 0; }
+.spaced section > p + p { margin-top: 1em; }
 
 /* l'attribut hidden doit toujours gagner (utilisé par script.js) */
 [hidden] { display: none !important; }
@@ -91,7 +95,7 @@ a.ref:hover, a.ref:visited:hover { background: var(--red); color: #fff; }
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0 2em;
-  max-width: 60em;
+  max-width: 52em;
   margin: 0 auto;
   padding: 0.8em 1.25em 0;
 }
@@ -104,7 +108,7 @@ a.ref:hover, a.ref:visited:hover { background: var(--red); color: #fff; }
 
 
 /* 5. Titre (\maketitle) et résumé (abstract) -------------- */
-header { margin-bottom: 1.6em; }
+header { margin-bottom: 1.2em; }
 header h1, header p { text-align: center; text-indent: 0; hyphens: manual; }
 
 h1 {
@@ -118,14 +122,14 @@ h1 {
 header .links, #contact .links { margin-top: 1em; }
 header .links a { white-space: nowrap; }
 
-.abstract { margin: 0 2.5em 2em; font-size: 0.9em; }
+.abstract { margin: 0 2.5em 1.5em; font-size: 0.9em; }
 .abstract h2 { margin: 0 0 0.4em; font-size: 1em; text-align: center; }
 .abstract h2 + p { text-indent: 1.5em; }
 
 
 /* 6. Sections numérotées ---------------------------------- */
 h2, h3 { position: relative; font-weight: 700; line-height: 1.2; break-after: avoid; }
-h2 { margin: 1.5em 0 0.7em; font-size: 1.44em; }
+h2 { margin: 1.2em 0 0.5em; font-size: 1.44em; }
 h3 { margin: 1.2em 0 0.45em; font-size: 1.2em; }
 
 /* numéro suspendu : un titre sur deux lignes reste aligné sur son début */
